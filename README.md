@@ -43,7 +43,7 @@ The finished website contains five pages:
 - JavaScript
 - Git and GitHub
 - GitHub Pages
-- Visual Studio CodeAdd professional project README
+- Visual Studio Code
 - Live Server
 
 No frontend framework or external JavaScript library was used.
